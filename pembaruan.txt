@@ -1,0 +1,6 @@
+# Berkas ini ditaruh di internet dan dibaca ResoShift setiap kali dibuka.
+# Naikkan "kode" (sama dengan versionCode di APK baru) setelah APK barunya diunggah.
+kode=2
+versi=1.2.0
+catatan=
+unduh=https://github.com/noanozomiart/resoshift
