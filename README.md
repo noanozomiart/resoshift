@@ -2,7 +2,7 @@
 
 Pengubah resolusi layar Android untuk tampilan iPad view. Gratis, tanpa iklan, semua fitur terbuka.
 
-**[Unduh ResoShift 1.2.0 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.2.0.apk)**
+**[Unduh ResoShift 1.3.0 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.3.0.apk)**
 
 Perlu Android 8 ke atas dan aplikasi [Shizuku](https://shizuku.rikka.app/).
 
@@ -11,9 +11,14 @@ Perlu Android 8 ke atas dan aplikasi [Shizuku](https://shizuku.rikka.app/).
 1. Pasang dan jalankan Shizuku. Di Android 11 ke atas bisa tanpa komputer.
 2. Pasang APK ResoShift, buka, lalu ketuk **Beri Izin**.
 3. Pilih bentuk layar dan game, lalu ketuk **MULAI**.
-4. Selesai main, ketuk **RESET** supaya layar kembali normal.
+4. Selesai main di mode **Layar penuh**, buka daftar aplikasi terakhir lalu geser ResoShift sampai tertutup.
+5. Selesai main di mode **Bingkai hitam**, ketuk **RESET** supaya layar kembali normal.
 
-Ketuk **RESET** juga sebelum menghapus aplikasi. Menghapus aplikasi tidak mengembalikan layar.
+Kalau tombol **RESET** tampil, ketuk dulu sebelum menghapus aplikasi. Menghapus aplikasi tidak mengembalikan layar.
+
+## Game tidak terbuka?
+
+Buka aplikasi Shizuku sebentar, kembali ke ResoShift, lalu ketuk **MULAI** lagi. Kalau muncul tulisan error, foto layarnya dan kirim lewat Issues.
 
 ## Perlu diketahui
 
