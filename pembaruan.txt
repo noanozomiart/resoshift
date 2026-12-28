@@ -1,6 +1,6 @@
 # Berkas ini ditaruh di internet dan dibaca ResoShift setiap kali dibuka.
 # Naikkan "kode" (sama dengan versionCode di APK baru) setelah APK barunya diunggah.
-kode=5
-versi=1.4.0
-catatan=Ada Mode tajam di Layar penuh. Matikan kalau game terasa berat atau HP panas.
+kode=6
+versi=1.4.1
+catatan=DPI buatan sendiri tidak lagi ke-reset. Ada Mode cadangan kalau layar hitam setelah logo game.
 unduh=https://github.com/noanozomiart/resoshift
