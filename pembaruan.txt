@@ -1,6 +1,6 @@
 # Berkas ini ditaruh di internet dan dibaca ResoShift setiap kali dibuka.
 # Naikkan "kode" (sama dengan versionCode di APK baru) setelah APK barunya diunggah.
-kode=4
-versi=1.3.1
-catatan=Sentuhan di HP Samsung sekarang masuk ke game.
+kode=5
+versi=1.4.0
+catatan=Ada Mode tajam di Layar penuh. Matikan kalau game terasa berat atau HP panas.
 unduh=https://github.com/noanozomiart/resoshift
