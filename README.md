@@ -2,7 +2,7 @@
 
 Pengubah resolusi layar Android untuk tampilan iPad view. Gratis, tanpa iklan, semua fitur terbuka.
 
-**[Unduh ResoShift 1.5.0 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.5.0.apk)**
+**[Unduh ResoShift 1.5.1 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.5.1.apk)**
 
 Perlu Android 8 ke atas dan aplikasi [Shizuku](https://shizuku.rikka.app/).
 
@@ -11,7 +11,7 @@ Perlu Android 8 ke atas dan aplikasi [Shizuku](https://shizuku.rikka.app/).
 1. Pasang dan jalankan Shizuku. Di Android 11 ke atas bisa tanpa komputer.
 2. Pasang APK ResoShift, buka, lalu ketuk **Beri Izin**.
 3. Pilih bentuk layar dan game, lalu ketuk **MULAI**.
-4. Selesai main di mode **Layar penuh**, buka daftar aplikasi terakhir lalu geser ResoShift sampai tertutup.
+4. Selesai main di mode **Layar penuh**, buka daftar aplikasi terakhir lalu geser ResoShift sampai tertutup. Kalau game tertutup sendiri, ResoShift kembali ke halaman utamanya.
 5. Selesai main di mode **Direct**, tutup game dari daftar aplikasi terakhir.
 6. Selesai main di mode **Bingkai hitam**, ketuk **RESET** supaya layar kembali normal.
 
@@ -27,6 +27,7 @@ Perlu Android 12 ke atas. Game dibuka langsung di layar HP lalu ditarik sampai p
 
 - Baru dicoba di Infinix GT 30 Pro dengan Android 16.
 - Layar PUBG kadang hitam sebentar kalau kamu pindah aplikasi waktu game masih loading. Tunggu beberapa detik.
+- Di HP dengan prosesor MediaTek, Direct menjaga batas kecepatan khusus game yang sudah ada di HP, supaya FPS tidak anjlok lama waktu ramai. HP bisa terasa lebih hangat.
 - Kalau Direct tidak jalan di HP kamu, pakai **Layar penuh** atau **Bingkai hitam**.
 
 ## Kapan tidak memakai Layar penuh
