@@ -1,6 +1,6 @@
 # Berkas ini ditaruh di internet dan dibaca ResoShift setiap kali dibuka.
 # Naikkan "kode" (sama dengan versionCode di APK baru) setelah APK barunya diunggah.
-kode=8
-versi=1.5.0
-catatan=Gambar sekarang HD tanpa setelan tambahan. Ada mode baru Direct (uji coba) yang tidak dibatasi 60 FPS.
+kode=9
+versi=1.5.1
+catatan=Layar hitam setelah game tertutup sudah diperbaiki. Letak tombol di mode Direct sekarang sama dengan Layar penuh, dan FPS lebih stabil waktu ramai di HP MediaTek.
 unduh=https://github.com/noanozomiart/resoshift
