@@ -1,6 +1,6 @@
 # Berkas ini ditaruh di internet dan dibaca ResoShift setiap kali dibuka.
 # Naikkan "kode" (sama dengan versionCode di APK baru) setelah APK barunya diunggah.
-kode=12
-versi=1.5.4
-catatan=Perbaikan untuk gambar di mode Direct yang hanya mengisi sebagian layar kalau kamu pindah aplikasi waktu game masih loading.
+kode=13
+versi=1.5.5
+catatan=Bisa dinyalakan tanpa Shizuku lewat ADB. Ada panel suhu, RAM, memori, dan baterai, angka FPS saat main, dan Mode tajam kalau gambar masih burik.
 unduh=https://github.com/noanozomiart/resoshift
