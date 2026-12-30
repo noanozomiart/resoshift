@@ -1,6 +1,6 @@
 # Berkas ini ditaruh di internet dan dibaca ResoShift setiap kali dibuka.
 # Naikkan "kode" (sama dengan versionCode di APK baru) setelah APK barunya diunggah.
-kode=9
-versi=1.5.1
-catatan=Layar hitam setelah game tertutup sudah diperbaiki. Letak tombol di mode Direct sekarang sama dengan Layar penuh, dan FPS lebih stabil waktu ramai di HP MediaTek.
+kode=11
+versi=1.5.3
+catatan=Perbaikan untuk game yang tertutup sendiri di Layar penuh, Shizuku yang mati saat MULAI ditekan, serta gambar dan sentuhan di Android 12.
 unduh=https://github.com/noanozomiart/resoshift
