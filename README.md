@@ -2,7 +2,7 @@
 
 Pengubah resolusi layar Android untuk tampilan iPad view. Gratis, tanpa iklan, semua fitur terbuka.
 
-**[Unduh ResoShift 1.5.3 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.5.3.apk)**
+**[Unduh ResoShift 1.5.4 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.5.4.apk)**
 
 Perlu Android 8 ke atas dan aplikasi [Shizuku](https://shizuku.rikka.app/). Di Android 16 ke atas, pakai Shizuku 13.6 atau yang lebih baru.
 
