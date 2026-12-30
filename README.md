@@ -2,9 +2,9 @@
 
 Pengubah resolusi layar Android untuk tampilan iPad view. Gratis, tanpa iklan, semua fitur terbuka.
 
-**[Unduh ResoShift 1.5.1 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.5.1.apk)**
+**[Unduh ResoShift 1.5.3 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.5.3.apk)**
 
-Perlu Android 8 ke atas dan aplikasi [Shizuku](https://shizuku.rikka.app/).
+Perlu Android 8 ke atas dan aplikasi [Shizuku](https://shizuku.rikka.app/). Di Android 16 ke atas, pakai Shizuku 13.6 atau yang lebih baru.
 
 ## Cara pakai
 
@@ -44,6 +44,16 @@ Kalau masih hitam, tunggu 1 menit, buka lagi ResoShift, lalu ketuk **Salin lapor
 ## Game tidak terbuka?
 
 Buka aplikasi Shizuku sebentar, kembali ke ResoShift, lalu ketuk **MULAI** lagi. Kalau muncul tulisan error, foto layarnya dan kirim lewat Issues.
+
+## Game tertutup sendiri di tengah main?
+
+Nyalakan juga **Debugging USB** di Opsi pengembang, lalu pastikan Shizuku masih berjalan. Kalau hanya Debugging nirkabel yang nyala, Android menghentikan Shizuku begitu WiFi putus, dan game di **Layar penuh** ikut tertutup.
+
+Kalau masih terjadi, buka lagi ResoShift, ketuk **Salin laporan** di bawah tombol MULAI, lalu tempel di Issues.
+
+## Sentuhan tidak masuk di Xiaomi, Redmi, atau Poco?
+
+Buka Opsi pengembang, nyalakan **Debugging USB (Setelan keamanan)**, nyalakan ulang HP, lalu jalankan Shizuku lagi. Bisa juga pakai mode **Direct**.
 
 ## Perlu diketahui
 
