@@ -2,9 +2,11 @@
 
 Pengubah resolusi layar Android untuk tampilan iPad view. Gratis, tanpa iklan, semua fitur terbuka.
 
-**[Unduh ResoShift 1.5.4 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.5.4.apk)**
+**[Unduh ResoShift 1.5.5 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.5.5.apk)**
 
-Perlu Android 8 ke atas dan aplikasi [Shizuku](https://shizuku.rikka.app/). Di Android 16 ke atas, pakai Shizuku 13.6 atau yang lebih baru.
+Tautannya diketuk tapi tidak terjadi apa-apa? Kalau halaman ini terbuka di dalam TikTok, ketuk titik tiga di pojok atas, pilih buka di browser, lalu unduh dari Chrome.
+
+Perlu Android 8 ke atas dan aplikasi [Shizuku](https://shizuku.rikka.app/). Mode **Direct** perlu Android 12 ke atas. Di Android 16 ke atas, pakai Shizuku 13.6 atau yang lebih baru. Kalau Shizuku tidak bisa dipakai di HP kamu, lihat [Shizuku sering mati](#shizuku-sering-mati).
 
 ## Cara pakai
 
@@ -21,6 +23,17 @@ Kalau tombol **RESET** tampil, ketuk dulu sebelum menghapus aplikasi. Menghapus 
 
 Nyalakan **Mode ringan**. Game jadi lebih ringan, tapi gambarnya lebih buram. Kalau dimatikan, gambar di mode **Layar penuh** setajam layar biasa.
 
+## Gambar burik atau pecah?
+
+Di bentuk 4:3, PUBG menggambar lebih sedikit titik daripada di layar biasa, lalu gambarnya ditarik selebar layar. Itu sebabnya terlihat lebih burik, walau grafiknya sudah HD.
+
+- Nyalakan **Mode tajam** di ResoShift. Garis tepi jadi lebih jelas, tetapi HP bekerja lebih berat. Hanya berlaku di **Layar penuh**.
+- Atau pilih bentuk yang lebih lebar, misalnya 16:10 atau 16:9. Pandangannya lebih sempit dari 4:3, tetapi gambarnya lebih jelas.
+
+## Angka FPS dan kondisi HP
+
+Halaman utama menampilkan memori, suhu, RAM, dan baterai HP. Kalau **Angka FPS saat main** dinyalakan, FPS, suhu, RAM, dan baterai juga tampil kecil di atas game. Geser untuk memindahkannya.
+
 ## Mode Direct (uji coba)
 
 Perlu Android 12 ke atas. Game dibuka langsung di layar HP lalu ditarik sampai penuh, jadi FPS tidak dibatasi 60. Layar utama dan aplikasi lain tetap berukuran normal.
@@ -28,12 +41,13 @@ Perlu Android 12 ke atas. Game dibuka langsung di layar HP lalu ditarik sampai p
 - Baru dicoba di Infinix GT 30 Pro dengan Android 16.
 - Layar PUBG kadang hitam sebentar kalau kamu pindah aplikasi waktu game masih loading. Tunggu beberapa detik.
 - Di HP dengan prosesor MediaTek, Direct menjaga batas kecepatan khusus game yang sudah ada di HP, supaya FPS tidak anjlok lama waktu ramai. HP bisa terasa lebih hangat.
-- Kalau Direct tidak jalan di HP kamu, pakai **Layar penuh** atau **Bingkai hitam**.
+- Kalau muncul pesan **Direct tidak bisa dipakai di HP ini**, ketuk **Salin laporan** lalu kirim lewat Issues, dan main dulu di **Layar penuh**.
 
 ## Kapan tidak memakai Layar penuh
 
 - **Android 13 ke bawah:** **Layar penuh** paling tinggi 60 FPS. Untuk 90 FPS ke atas, coba **Direct** atau **Bingkai hitam**.
 - **HP yang tidak mengizinkan game dibuka di layar kedua**, umumnya HP RAM kecil: **Layar penuh** tidak bisa dipakai. Coba **Direct** atau **Bingkai hitam**.
+- **Huawei dengan Android 10:** HP bisa memindahkan game kembali ke layar biasa. ResoShift mencoba menariknya lagi. Kalau tetap ditolak, muncul pesan untuk memakai **Bingkai hitam**.
 
 ## Layar hitam setelah logo game?
 
@@ -50,6 +64,23 @@ Buka aplikasi Shizuku sebentar, kembali ke ResoShift, lalu ketuk **MULAI** lagi.
 Nyalakan juga **Debugging USB** di Opsi pengembang, lalu pastikan Shizuku masih berjalan. Kalau hanya Debugging nirkabel yang nyala, Android menghentikan Shizuku begitu WiFi putus, dan game di **Layar penuh** ikut tertutup.
 
 Kalau masih terjadi, buka lagi ResoShift, ketuk **Salin laporan** di bawah tombol MULAI, lalu tempel di Issues.
+
+## Shizuku sering mati?
+
+ResoShift bisa dinyalakan tanpa Shizuku. Nyalakan dulu **Debugging USB** di Opsi pengembang. Di Xiaomi, Redmi, dan Poco nyalakan juga **Debugging USB (Setelan keamanan)**.
+
+**Dari HP**, pakai aplikasi yang punya akses ADB, misalnya Brevent:
+
+1. Buka ResoShift, ketuk **Nyalakan tanpa Shizuku**, lalu salin perintah untuk HP.
+2. Tempel di Brevent lewat menu **Exec Command**, lalu jalankan.
+
+**Dari PC** yang sudah ada [ADB](https://developer.android.com/tools/releases/platform-tools)-nya, colok HP lalu jalankan:
+
+```
+adb shell "content read --uri content://com.resoshift.app.vscreen | sh"
+```
+
+Kalau berhasil, status di ResoShift menjadi **Terhubung lewat ADB**. Kabelnya boleh dicabut, tetapi Debugging USB harus tetap nyala. Ulangi setiap HP dinyalakan ulang.
 
 ## Sentuhan tidak masuk di Xiaomi, Redmi, atau Poco?
 
