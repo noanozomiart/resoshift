@@ -2,7 +2,7 @@
 
 Pengubah resolusi layar Android untuk tampilan iPad view. Gratis, tanpa iklan, semua fitur terbuka.
 
-**[Unduh ResoShift 1.6.0 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.6.0.apk)**
+**[Unduh ResoShift 1.6.1 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.6.1.apk)**
 
 Tautannya diketuk tapi tidak terjadi apa-apa? Kalau halaman ini terbuka di dalam TikTok, ketuk titik tiga di pojok atas, pilih buka di browser, lalu unduh dari Chrome.
 
@@ -45,7 +45,13 @@ Di bentuk 4:3, PUBG menggambar lebih sedikit titik daripada di layar biasa, lalu
 
 Tab **Main** menampilkan memori, suhu, RAM, dan baterai HP. Kalau **Angka FPS saat main** dinyalakan di **Pengaturan**, FPS, suhu, RAM, dan baterai juga tampil kecil di atas game.
 
-Selama 15 detik pertama tulisannya punya kotak dan bisa digeser. Sesudah itu, atau begitu diketuk sekali, kotaknya hilang dan ketukan tembus ke tombol game di bawahnya. Mau memindahkannya lagi? Keluar dari game sebentar, lalu masuk lagi.
+Tulisannya terkunci dan ketukan di atasnya tembus ke tombol game. Mau memindahkannya? Pakai tombol **FPS** di panel atas HP, tempat Wi-Fi dan data:
+
+1. Buka **Pengaturan** di ResoShift, ketuk **Tombol FPS di panel atas**, lalu izinkan. Cukup sekali. Di Android 12 ke bawah, tarik panel atas, ketuk ikon pensil, lalu seret **FPS** ke dalamnya.
+2. Saat main, tarik panel atas dan ketuk **FPS**. Tulisannya punya kotak dan bisa digeser.
+3. Ketuk **FPS** sekali lagi untuk menguncinya.
+
+Tombolnya masuk di urutan paling bawah panel. Supaya cepat dijangkau, pindahkan ke atas lewat ikon pensil.
 
 ## Atur DPI
 
