@@ -2,7 +2,7 @@
 
 Pengubah resolusi layar Android untuk tampilan iPad view. Gratis, tanpa iklan, semua fitur terbuka.
 
-**[Unduh ResoShift 1.6.1 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.6.1.apk)**
+**[Unduh ResoShift 1.6.2 (APK)](https://github.com/noanozomiart/resoshift/raw/main/ResoShift-1.6.2.apk)**
 
 Tautannya diketuk tapi tidak terjadi apa-apa? Kalau halaman ini terbuka di dalam TikTok, ketuk titik tiga di pojok atas, pilih buka di browser, lalu unduh dari Chrome.
 
