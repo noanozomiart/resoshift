@@ -1,6 +1,6 @@
 # Berkas ini ditaruh di internet dan dibaca ResoShift setiap kali dibuka.
 # Naikkan "kode" (sama dengan versionCode di APK baru) setelah APK barunya diunggah.
-kode=15
-versi=1.6.0
-catatan=Tampilan baru, kunci lebar supaya 4:3 tidak ditarik sampai penuh, Kualitas gambar dari 360p sampai Tajam di semua mode, DPI bisa diatur sendiri, dan angka FPS yang tidak menghalangi tombol game.
+kode=16
+versi=1.6.1
+catatan=Tombol FPS di panel atas untuk menggeser dan mengunci angka FPS, angka FPS tidak pindah sendiri lagi saat masuk match, dan laporan yang lebih lengkap kalau ResoShift berhenti mendadak.
 unduh=https://github.com/noanozomiart/resoshift
